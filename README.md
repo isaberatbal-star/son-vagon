@@ -4,6 +4,12 @@
 
 Yapımcı: **isaberatbal-star**
 
+**Hepsi bir arada:** **[Son-Vagon-Ucleme.exe (415 MB)](https://github.com/isaberatbal-star/son-vagon/releases/download/v4.0-ucleme/Son-Vagon-Ucleme.exe)**
+
+Tek dosya, tek menü. Üç oyun da içinde. İlk oyunda verdiğin kararlar ötekilerde karşına çıkıyor, "Seçimlerin" sayfası üçünü de listeliyor. Ayrı sürümleri oynadıysan kayıtların kendiliğinden buraya kopyalanır.
+
+İstersen tek tek de indirebilirsin:
+
 | Oyun | Nerede geçiyor | İndir |
 |:--|:--|:--|
 | **1. Son Vagon** | M1 metro hattı, gece 00.40 | **[Son-Vagon-M1.exe (365 MB)](https://github.com/isaberatbal-star/son-vagon/releases/latest/download/Son-Vagon-M1.exe)** |
