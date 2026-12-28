@@ -1,22 +1,98 @@
 # Son Vagon
 
-İstanbul M1 metrosunda geçen Türkçe korku oyunu. Windows için, kurulum gerekmez.
+İstanbul metrosunda başlayıp Palandöken'de biten iki Türkçe korku oyunu. İkisi de Windows için, ikisi de tek dosya, kurulum istemiyor.
 
-## İndir
+| Oyun | Nerede geçiyor | İndir |
+|:--|:--|:--|
+| **1. Son Vagon** | M1 metro hattı, gece 00.40 | **[Son-Vagon-M1.exe (364 MB)](https://github.com/isaberatbal-star/son-vagon/releases/latest/download/Son-Vagon-M1.exe)** |
+| **2. Son Vagon: Eksi On Sekiz** | Aynı sabah, uçakta | **[Son-Vagon-Eksi-On-Sekiz.exe (306 MB)](https://github.com/isaberatbal-star/son-vagon/releases/download/v2.0-eksi-on-sekiz/Son-Vagon-Eksi-On-Sekiz.exe)** |
 
-**[Son Vagon'u indir (364 MB)](https://github.com/isaberatbal-star/son-vagon/releases/latest/download/Son-Vagon-M1.exe)**
+İkinci oyun, birincinin havalimanı sonundan devam eder. Önce birinciyi oynarsan kişileri tanırsın, ama ikinciyi tek başına da oynayabilirsin.
 
 ## Nasıl açılır
 
 1. Dosyayı indir ve çift tıkla. Kurulum yok.
-2. Oyun imzalı olmadığı için Windows "bilinmeyen yayıncı" uyarısı gösterebilir. "Ek bilgi", sonra "Yine de çalıştır" seçeneğine bas.
+2. Oyunlar imzalı olmadığı için Windows "bilinmeyen yayıncı" uyarısı gösterebilir. "Ek bilgi", sonra "Yine de çalıştır" seçeneğine bas.
 
-Gerekenler: 64 bit Windows ve Vulkan destekleyen bir ekran kartı. Windows 10'da denendi.
+Gerekenler: 64 bit Windows ve Vulkan destekleyen bir ekran kartı. Windows 10'da, 2 GB'lık NVIDIA MX130 kartlı bir dizüstünde denendi. Oyunlar çözünürlüğü kartın gücüne göre kendi ayarlar.
 
-## Tuşlar
+---
+
+## Son Vagon: Eksi On Sekiz
+
+![Kokpit camındaki yaratık](resim/eksi-1.jpg)
+
+Metrodan sağ çıkanlar Atatürk Havalimanı'nda bir kargo uçağına biniyor. Telsizdeki ses Erzurum'da güvenli bir yer olduğunu söylüyor: Palandöken, eksi on sekiz derece. Soğukta kireç yürümüyor.
+
+Kalkışta pilot Nihan'ın elleri kireç tutuyor. Uçağı sürmek, hayatı boyunca yalnız tren sürmüş olan Ferit'e, yani sana kalıyor.
+
+### Bölümler
+
+1. **Kalkış.** Pistte biri var ve uçağa doğru koşuyor.
+2. **Kirazlı'nın damı.** İstanbul'u yukarıdan ilk kez görüyorsun. Elinde tek ilaç kolisi var, bekleyen iki taraf.
+3. **Bulut.** Alçakta kireç yürüyor, yüksekte kanat buz tutuyor. Kanatta da biri duruyor, şimşek çakınca görünüyor.
+4. **Tuz Gölü.** Motorlar susuyor, göle iniyorsun. Sisin içinde bir metro vagonu bekliyor.
+5. **Raysız.** Gün batarken tuzun üstünde kalkış. O vagon bu kez peşinde.
+6. **Eksi on sekiz.** Gece, tipi, tek motor. İki kule seni çağırıyor, biri yalan söylüyor.
+
+| | |
+|:--:|:--:|
+| ![İstanbul](resim/eksi-2.jpg) | ![Bulut](resim/eksi-3.jpg) |
+| ![Tuz Gölü](resim/eksi-4.jpg) | ![Palandöken](resim/eksi-5.jpg) |
+
+### Seçimlerin sonucu değiştirir
+
+Koli, Asım, telsizdeki soru ve indiğin pist sonu belirler. Dört ayrı son ve sekiz başarım var. Oyun bölüm başlarında ve uzun bölümlerin ortasında kendiliğinden kaydeder. Ulaştığın bölümü ana menüden yeniden açabilirsin.
+
+### Tuşlar
+
+| Uçakta | Tuş |
+|:--|:--|
+| Burun aşağı, yukarı | W, S |
+| Sola, sağa yatır | A, D |
+| Gaz ver, kıs | Shift, Ctrl |
+| Tekerlekler | G |
+| Kanat ısıtması | H |
+| Yerde fren | Boşluk |
+| Koliyi bırak, telsizi çevir | E |
+| Etrafa bak | Fare |
+| Kokpitte ateş et | Sol tık |
+
+| Yaya | Tuş |
+|:--|:--|
+| Yürü, koş, eğil | W A S D, Shift, Ctrl / C |
+| Etkileşim | E |
+| Fener, sargı | F, H |
+| Saldır, nişan al, doldur | Sol tık, sağ tık, R |
+| Levye, tabanca | 1 / 2 veya tekerlek |
+
+W ile S ters geliyorsa ayarlardan "Ters burun kumandası" seçeneğini aç.
+
+### Uçarken işine yarar
+
+- Sağ alttaki üç ölçeğe bak: yakıt, buz, kireç. Buz dolarsa uçak ağırlaşır, ısıtma onu çözer ama kireci besler.
+- Uçak bıraktığında kendini düzeltir. Dönmek için yatır ve bekle, burnu zorlama.
+- Hız düşünce alarm çalar. Burnu indir, gaz ver.
+- İnerken gazı kıs, tekerlekleri aç, yere on metre kala burnu yavaşça kaldır. Gazı kesip tekerlekleri açtıysan elini çekebilirsin: uçak kendi süzülür ve oturur.
+
+---
+
+## Son Vagon
+
+![Yenikapı](resim/m1-1.jpg)
+
+Makinist Ferit Acar, gece 00.40'ta Yenikapı'dan son treni kaldırıyor. İnsanlar kireçleşip heykele dönüyor, sese kıpırdıyor. Eşi Sevim, hattın öbür ucunda, Kirazlı'da.
+
+Treni sen sürersin. Duraklarda inip panoyu açar, malzeme toplar, yolcu alırsın. Otogar'da hat ikiye ayrılır: Havalimanı ya da Kirazlı. İki yolun sonu ayrıdır.
+
+Ana menüde üç oyun daha var: vardığın bir duraktan başlamak, dalga dalga gelenlere dayandığın gece vardiyası ve kimsenin olmadığı serbest sefer.
+
+| | |
+|:--:|:--:|
+| ![Makinist kabini](resim/m1-2.jpg) | ![Peron](resim/m1-3.jpg) |
 
 | İş | Tuş |
-|---|---|
+|:--|:--|
 | Hareket, koşma, eğilme | W A S D, Shift, Ctrl / C |
 | Etkileşim, defter | E, Tab |
 | Fener, sargı | F, H |
@@ -24,12 +100,12 @@ Gerekenler: 64 bit Windows ve Vulkan destekleyen bir ekran kartı. Windows 10'da
 | Silah seçimi | 1 / 2 / 3 veya tekerlek |
 | Trende kapılar, yön, korna | Q, X, Boşluk |
 
-Tam liste oyunun ayarlarında var.
+---
 
 ## Uyarı
 
-Oyunda ani korkutmalar, kan ve şiddet var. Ani korkutmaları ayarlardan kapatabilirsin.
+Oyunlarda ani korkutmalar, kan ve şiddet var. Ani korkutmaları ayarlardan kapatabilirsin.
 
 ## Yapım
 
-Godot Engine 4.5.1 (MIT) ile yapıldı. Modeller, dokular ve ışık Blender ile bu oyun için hazırlandı. Sesler BigSoundBank.com / Joseph Sardin (CC0), yazı tipi Inter (SIL OFL 1.1). Kodun bir bölümü yapay zekâ ajanlarıyla yazıldı.
+Godot Engine 4.5.1 (MIT) ile yapıldı. Modeller, dokular ve ışık Blender ile bu oyunlar için hazırlandı. Sesler BigSoundBank.com / Joseph Sardin (CC0), yazı tipi Inter (SIL OFL 1.1). Kodun bir bölümü yapay zekâ ajanlarıyla yazıldı.
