@@ -2,13 +2,15 @@
 
 İstanbul metrosunda başlayan üç Türkçe korku oyunu. Üçü de Windows için, her biri tek dosya, kurulum istemiyor.
 
+Yapımcı: **isaberatbal-star**
+
 | Oyun | Nerede geçiyor | İndir |
 |:--|:--|:--|
-| **1. Son Vagon** | M1 metro hattı, gece 00.40 | **[Son-Vagon-M1.exe (364 MB)](https://github.com/isaberatbal-star/son-vagon/releases/latest/download/Son-Vagon-M1.exe)** |
-| **2. Son Vagon: Eksi On Sekiz** | Aynı sabah, uçakta | **[Son-Vagon-Eksi-On-Sekiz.exe (306 MB)](https://github.com/isaberatbal-star/son-vagon/releases/download/v2.0-eksi-on-sekiz/Son-Vagon-Eksi-On-Sekiz.exe)** |
-| **3. Son Vagon: Kırk Dört** | Kirazlı istasyonu, 141. gece | **[Son-Vagon-Kirk-Dort.exe (389 MB)](https://github.com/isaberatbal-star/son-vagon/releases/download/v3.0-kirk-dort/Son-Vagon-Kirk-Dort.exe)** |
+| **1. Son Vagon** | M1 metro hattı, gece 00.40 | **[Son-Vagon-M1.exe (365 MB)](https://github.com/isaberatbal-star/son-vagon/releases/latest/download/Son-Vagon-M1.exe)** |
+| **2. Son Vagon: Eksi On Sekiz** | Aynı sabah, uçakta | **[Son-Vagon-Eksi-On-Sekiz.exe (307 MB)](https://github.com/isaberatbal-star/son-vagon/releases/download/v2.0-eksi-on-sekiz/Son-Vagon-Eksi-On-Sekiz.exe)** |
+| **3. Son Vagon: Kırk Dört** | Kirazlı istasyonu, 141. gece | **[Son-Vagon-Kirk-Dort.exe (390 MB)](https://github.com/isaberatbal-star/son-vagon/releases/download/v3.0-kirk-dort/Son-Vagon-Kirk-Dort.exe)** |
 
-İlk oyunun iki sonu var, öteki iki oyun oralardan devam ediyor: *Eksi On Sekiz* havalimanından, *Kırk Dört* Kirazlı'dan. Önce ilk oyunu oynarsan kişileri tanırsın, ama her birini tek başına da oynayabilirsin.
+Öteki iki oyun ilk oyunun iki iyi bitişinden devam ediyor: *Eksi On Sekiz* havalimanından, *Kırk Dört* Kirazlı'dan. Önce ilk oyunu oynarsan kişileri tanırsın, ama her birini tek başına da oynayabilirsin.
 
 ## Nasıl açılır
 
@@ -41,9 +43,13 @@ Bilmen gereken tek kural şu: kireç duyduğunu tekrar eder, yeni bir şey söyl
 | ![Üs](resim/kirk-2.jpg) | ![Kapıdaki sürgü](resim/kirk-3.jpg) |
 | ![Sefer](resim/kirk-4.jpg) | ![Gece](resim/kirk-5.jpg) |
 
-### Seçimlerin sonucu değiştirir
+### Kime güvendiğin sonu belirler
 
-Kimi içeri aldığın, kimi uyandırdığın, kimi suçladığın ertesi günü değiştirir. Son gecenin altı ayrı sonu, oyunun on iki başarımı var. Oyun her evrenin başında kendiliğinden kaydeder. Ulaştığın günü ana menüden yeniden açabilirsin.
+Dolaptan bir şişe eksiliyor ve kireç şişe çalmaz. İçeriden biri yalan söylüyor, suç başkasının çantasından çıkıyor. Kime inandığını herkesin önünde sen söylüyorsun.
+
+Son gece canını birine bırakman gerekiyor: su kapağının kolunu o tutacak. Ona önceki günlerde nasıl davrandıysan ya seni bekler, ya kapağı üstüne kapatır, ya da kolu bırakıp gider. On bir ayrı son var. Kapanış ekranı kime güvendiğini ve sözünü tutup tutmadığını açıkça yazar.
+
+Oyunun on altı başarımı var. Oyun her evrenin başında kendiliğinden kaydeder. Ulaştığın günü ana menüden yeniden açabilirsin.
 
 ### Tuşlar
 
@@ -87,9 +93,11 @@ Kalkışta pilot Nihan'ın elleri kireç tutuyor. Uçağı sürmek, hayatı boyu
 | ![İstanbul](resim/eksi-2.jpg) | ![Bulut](resim/eksi-3.jpg) |
 | ![Tuz Gölü](resim/eksi-4.jpg) | ![Palandöken](resim/eksi-5.jpg) |
 
-### Seçimlerin sonucu değiştirir
+### Kime güvendiğin sonu belirler
 
-Koli, Asım, telsizdeki soru ve indiğin pist sonu belirler. Dört ayrı son ve sekiz başarım var. Oyun bölüm başlarında ve uzun bölümlerin ortasında kendiliğinden kaydeder. Ulaştığın bölümü ana menüden yeniden açabilirsin.
+İlaç kolisinden bir doz eksiliyor. Biri aldı, biri suçu başkasına attı. İnişte iki elin de kumandada, telsizi birine vermek zorundasın. Verdiğin kişi ya doğruyu söyler, ya susar, ya da uçağı başka yere indirir.
+
+On üç ayrı son ve on başarım var. Kapanış ekranı telsizi kime verdiğini ve sözünü tutup tutmadığını yazar. Oyun bölüm başlarında ve uzun bölümlerin ortasında kendiliğinden kaydeder. Ulaştığın bölümü ana menüden yeniden açabilirsin.
 
 ### Tuşlar
 
@@ -132,6 +140,8 @@ Makinist Ferit Acar, gece 00.40'ta Yenikapı'dan son treni kaldırıyor. İnsanl
 
 Treni sen sürersin. Duraklarda inip panoyu açar, malzeme toplar, yolcu alırsın. Otogar'da hat ikiye ayrılır: Havalimanı ya da Kirazlı. İki yolun sonu ayrıdır.
 
+Yedi yıl önce suçu Ferit'in üstüne atan tutanakta iki imza var. İkincisi kimin, onu yolda öğreniyorsun. Son girişte makası birinin tutması gerekiyor: affettiğin, susturduğun ya da anlaştığın kişi o anda ne yapacağına kendi karar veriyor. Sekiz ayrı son var.
+
 Ana menüde üç oyun daha var: vardığın bir duraktan başlamak, dalga dalga gelenlere dayandığın gece vardiyası ve kimsenin olmadığı serbest sefer.
 
 | | |
@@ -152,6 +162,10 @@ Ana menüde üç oyun daha var: vardığın bir duraktan başlamak, dalga dalga 
 ## Uyarı
 
 Oyunlarda ani korkutmalar, kan ve şiddet var. Ani korkutmaları ayarlardan kapatabilirsin.
+
+## Yapımcı
+
+Bu üç oyunun yapımcısı ve yayıncısı **[isaberatbal-star](https://github.com/isaberatbal-star)**. © 2026, tüm hakları saklıdır. Resmî indirme yeri yalnız bu sayfa. İzinler [LICENSE.md](LICENSE.md) dosyasında yazıyor.
 
 ## Yapım
 
