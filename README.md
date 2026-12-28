@@ -1,13 +1,14 @@
 # Son Vagon
 
-İstanbul metrosunda başlayıp Palandöken'de biten iki Türkçe korku oyunu. İkisi de Windows için, ikisi de tek dosya, kurulum istemiyor.
+İstanbul metrosunda başlayan üç Türkçe korku oyunu. Üçü de Windows için, her biri tek dosya, kurulum istemiyor.
 
 | Oyun | Nerede geçiyor | İndir |
 |:--|:--|:--|
 | **1. Son Vagon** | M1 metro hattı, gece 00.40 | **[Son-Vagon-M1.exe (364 MB)](https://github.com/isaberatbal-star/son-vagon/releases/latest/download/Son-Vagon-M1.exe)** |
 | **2. Son Vagon: Eksi On Sekiz** | Aynı sabah, uçakta | **[Son-Vagon-Eksi-On-Sekiz.exe (306 MB)](https://github.com/isaberatbal-star/son-vagon/releases/download/v2.0-eksi-on-sekiz/Son-Vagon-Eksi-On-Sekiz.exe)** |
+| **3. Son Vagon: Kırk Dört** | Kirazlı istasyonu, 141. gece | **[Son-Vagon-Kirk-Dort.exe (389 MB)](https://github.com/isaberatbal-star/son-vagon/releases/download/v3.0-kirk-dort/Son-Vagon-Kirk-Dort.exe)** |
 
-İkinci oyun, birincinin havalimanı sonundan devam eder. Önce birinciyi oynarsan kişileri tanırsın, ama ikinciyi tek başına da oynayabilirsin.
+İlk oyunun iki sonu var, öteki iki oyun oralardan devam ediyor: *Eksi On Sekiz* havalimanından, *Kırk Dört* Kirazlı'dan. Önce ilk oyunu oynarsan kişileri tanırsın, ama her birini tek başına da oynayabilirsin.
 
 ## Nasıl açılır
 
@@ -15,6 +16,52 @@
 2. Oyunlar imzalı olmadığı için Windows "bilinmeyen yayıncı" uyarısı gösterebilir. "Ek bilgi", sonra "Yine de çalıştır" seçeneğine bas.
 
 Gerekenler: 64 bit Windows ve Vulkan destekleyen bir ekran kartı. Windows 10'da, 2 GB'lık NVIDIA MX130 kartlı bir dizüstünde denendi. Oyunlar çözünürlüğü kartın gücüne göre kendi ayarlar.
+
+---
+
+## Son Vagon: Kırk Dört
+
+![527 numaralı vagon](resim/kirk-1.jpg)
+
+İlk oyunun Kirazlı sonundan beş ay sonra. Son istasyon artık bir ev: iki barikat, bir soba, uzun bir masa. Yedi yıl önce hattan koparılan 527 numaralı vagon peronda duruyor. İçindeki 43 yolcudan 29'u uyandı, 14'ü hâlâ koltuğunda taş gibi oturuyor.
+
+Her gece 03.17'de vagona girip onları sayıyorsun. 141. gece bir kişi fazla çıkıyor.
+
+### Bir gün nasıl geçiyor
+
+1. **Sabah.** Masada konuş, işleri paylaş, malzemeni hazırla.
+2. **Sefer.** Treni sen sürüyorsun. Dört gün, dört ayrı durak, dört ayrı iş.
+3. **Akşam.** Kapıya gelenler oluyor. Sürgüyü açıp soru soruyor, kimi içeri alacağına karar veriyorsun.
+4. **Gece.** Uyuyanlardan birini uyandırıyorsun, sesine gelenleri sabaha kadar iki kapıda tutuyorsun. Sonra yine sayım.
+
+Bilmen gereken tek kural şu: kireç duyduğunu tekrar eder, yeni bir şey söyleyemez.
+
+| | |
+|:--:|:--:|
+| ![Üs](resim/kirk-2.jpg) | ![Kapıdaki sürgü](resim/kirk-3.jpg) |
+| ![Sefer](resim/kirk-4.jpg) | ![Gece](resim/kirk-5.jpg) |
+
+### Seçimlerin sonucu değiştirir
+
+Kimi içeri aldığın, kimi uyandırdığın, kimi suçladığın ertesi günü değiştirir. Son gecenin altı ayrı sonu, oyunun on iki başarımı var. Oyun her evrenin başında kendiliğinden kaydeder. Ulaştığın günü ana menüden yeniden açabilirsin.
+
+### Tuşlar
+
+| İş | Tuş |
+|:--|:--|
+| Yürü, koş, eğil | W A S D, Shift, Ctrl / C |
+| Etkileşim, konuşma | E |
+| Fener, sargı, cepler | F, H, Tab |
+| Saldır, nişan al, doldur | Sol tık, sağ tık, R |
+| Levye, tabanca, tüfek | 1 / 2 / 3 veya tekerlek |
+| Trende hız kolu, kapılar, yön, korna | W S, Q, X, Boşluk |
+
+### Üste işine yarar
+
+- Hurda barikata, tuz eşiğe, yakıt jeneratöre gider. Gece başlamadan bitir.
+- Nöbetçiyle konuşup yerini değiştirebilirsin. Uyandırdığın kişiler de nöbet tutar.
+- Kapıdakine acele etme. Nefesine, eline ve aynı cümleyi iki kere kurup kurmadığına bak.
+- Vagonda sayarken fenerini yak ve yüzlere de bak, yalnız sayıya değil.
 
 ---
 
